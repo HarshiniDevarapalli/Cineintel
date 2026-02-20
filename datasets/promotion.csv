@@ -1,0 +1,52 @@
+id,genre,budget_range,target_age_group,promotion_type
+1,Action,Low,13-17,YouTube Trailer Ads
+2,Action,Low,18-25,YouTube Trailer Ads
+3,Action,Low,26-35,Instagram Influencers
+4,Action,Medium,18-25,YouTube Trailer Ads
+5,Action,Medium,26-35,Instagram Influencers
+6,Action,High,18-25,YouTube Trailer Ads
+7,Action,High,26-35,YouTube Trailer Ads
+8,Drama,Low,18-25,Instagram Influencers
+9,Drama,Low,26-35,Poster Campaign
+10,Drama,Medium,18-25,Instagram Influencers
+11,Drama,Medium,26-35,Poster Campaign
+12,Drama,Medium,36-50,TV Talk Shows
+13,Drama,High,26-35,TV Talk Shows
+14,Drama,High,36-50,Print Interviews
+15,Comedy,Low,13-17,YouTube Shorts
+16,Comedy,Low,18-25,Instagram Reels
+17,Comedy,Medium,18-25,Instagram Influencers
+18,Comedy,Medium,26-35,YouTube Trailer Ads
+19,Comedy,High,18-25,YouTube Trailer Ads
+20,Comedy,High,26-35,Instagram Influencers
+21,Thriller,Low,18-25,YouTube Trailer Ads
+22,Thriller,Low,26-35,Poster Campaign
+23,Thriller,Medium,18-25,YouTube Trailer Ads
+24,Thriller,Medium,26-35,Instagram Influencers
+25,Thriller,High,18-25,YouTube Trailer Ads
+26,Thriller,High,26-35,YouTube Trailer Ads
+27,Romance,Low,13-17,Instagram Influencers
+28,Romance,Low,18-25,Instagram Influencers
+29,Romance,Medium,18-25,YouTube Trailer Ads
+30,Romance,Medium,26-35,Poster Campaign
+31,Romance,High,18-25,YouTube Trailer Ads
+32,Romance,High,26-35,TV Talk Shows
+33,Action,Medium,13-17,YouTube Shorts
+34,Comedy,Medium,13-17,YouTube Shorts
+35,Thriller,Medium,13-17,YouTube Shorts
+36,Drama,Low,36-50,Print Interviews
+37,Drama,Medium,13-17,YouTube Trailer Ads
+38,Romance,Low,26-35,Poster Campaign
+39,Action,High,36-50,TV Talk Shows
+40,Thriller,High,36-50,TV Talk Shows
+41,Comedy,High,36-50,TV Talk Shows
+42,Action,Low,36-50,Print Interviews
+43,Romance,Medium,36-50,TV Talk Shows
+44,Comedy,Low,26-35,Poster Campaign
+45,Drama,High,18-25,YouTube Trailer Ads
+46,Thriller,Low,36-50,Print Interviews
+47,Action,Medium,36-50,TV Talk Shows
+48,Romance,High,13-17,Instagram Influencers
+49,Comedy,Medium,36-50,TV Talk Shows
+50,Thriller,Medium,36-50,TV Talk Shows
+

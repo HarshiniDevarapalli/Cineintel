@@ -1,0 +1,52 @@
+movie_id,actor,actress,genre,budget,target_age_group,target_region,preferred_platform
+1,Actor A,Actress A,Action,25,18-25,Hyderabad,Theatre
+2,Actor A,Actress B,Action,35,18-25,Bangalore,Theatre
+3,Actor A,Actress C,Drama,18,26-35,Chennai,Netflix
+4,Actor A,Actress D,Romance,22,18-25,Mumbai,Netflix
+5,Actor A,Actress E,Thriller,40,26-35,Bangalore,Amazon Prime
+6,Actor B,Actress A,Action,60,18-25,Hyderabad,Theatre
+7,Actor B,Actress B,Drama,30,26-35,Mumbai,Netflix
+8,Actor B,Actress C,Comedy,15,13-17,Hyderabad,Netflix
+9,Actor B,Actress D,Thriller,55,26-35,Bangalore,Amazon Prime
+10,Actor B,Actress E,Romance,28,18-25,Chennai,Theatre
+11,Actor C,Actress A,Drama,20,26-35,Bangalore,Netflix
+12,Actor C,Actress B,Comedy,12,13-17,Hyderabad,Netflix
+13,Actor C,Actress C,Action,45,18-25,Mumbai,Theatre
+14,Actor C,Actress D,Thriller,70,26-35,Chennai,Amazon Prime
+15,Actor C,Actress E,Romance,24,18-25,Bangalore,Netflix
+16,Actor D,Actress A,Action,80,18-25,Mumbai,Theatre
+17,Actor D,Actress B,Drama,38,26-35,Hyderabad,Netflix
+18,Actor D,Actress C,Comedy,17,13-17,Chennai,Netflix
+19,Actor D,Actress D,Thriller,65,26-35,Bangalore,Amazon Prime
+20,Actor D,Actress E,Romance,32,18-25,Mumbai,Theatre
+21,Actor E,Actress A,Action,55,18-25,Hyderabad,Theatre
+22,Actor E,Actress B,Drama,27,26-35,Bangalore,Netflix
+23,Actor E,Actress C,Comedy,14,13-17,Mumbai,Netflix
+24,Actor E,Actress D,Thriller,50,26-35,Chennai,Amazon Prime
+25,Actor E,Actress E,Romance,21,18-25,Hyderabad,Netflix
+26,Actor F,Actress A,Action,90,18-25,Bangalore,Theatre
+27,Actor F,Actress B,Drama,42,26-35,Chennai,Netflix
+28,Actor F,Actress C,Comedy,16,13-17,Hyderabad,Netflix
+29,Actor F,Actress D,Thriller,75,26-35,Mumbai,Amazon Prime
+30,Actor F,Actress E,Romance,29,18-25,Bangalore,Theatre
+31,Actor G,Actress A,Action,52,18-25,Chennai,Theatre
+32,Actor G,Actress B,Drama,36,26-35,Hyderabad,Netflix
+33,Actor G,Actress C,Comedy,19,13-17,Bangalore,Netflix
+34,Actor G,Actress D,Thriller,62,26-35,Mumbai,Amazon Prime
+35,Actor G,Actress E,Romance,23,18-25,Chennai,Netflix
+36,Actor H,Actress A,Action,85,18-25,Mumbai,Theatre
+37,Actor H,Actress B,Drama,33,26-35,Bangalore,Netflix
+38,Actor H,Actress C,Comedy,13,13-17,Hyderabad,Netflix
+39,Actor H,Actress D,Thriller,58,26-35,Chennai,Amazon Prime
+40,Actor H,Actress E,Romance,26,18-25,Mumbai,Theatre
+41,Actor I,Actress A,Action,48,18-25,Bangalore,Theatre
+42,Actor I,Actress B,Drama,31,26-35,Chennai,Netflix
+43,Actor I,Actress C,Comedy,11,13-17,Mumbai,Netflix
+44,Actor I,Actress D,Thriller,53,26-35,Hyderabad,Amazon Prime
+45,Actor I,Actress E,Romance,19,18-25,Bangalore,Netflix
+46,Actor J,Actress A,Action,95,18-25,Hyderabad,Theatre
+47,Actor J,Actress B,Drama,44,26-35,Mumbai,Netflix
+48,Actor J,Actress C,Comedy,18,13-17,Chennai,Netflix
+49,Actor J,Actress D,Thriller,68,26-35,Bangalore,Amazon Prime
+50,Actor J,Actress E,Romance,27,18-25,Hyderabad,Theatre
+
